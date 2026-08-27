@@ -1,0 +1,10 @@
+{
+  "source_records": 71,
+  "parsed_ok": 71,
+  "encoded_frames": 71,
+  "decoded_valid": 71,
+  "final_targets": 24,
+  "sqlite_inserted": 71,
+  "precision_rows": 497,
+  "validation_entries": 0
+}

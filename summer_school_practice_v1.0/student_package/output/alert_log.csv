@@ -1,0 +1,6 @@
+﻿alert_time,target_id,alert_type,severity,field,description
+1710000120,780def,POSITION_MISSING,HIGH,lat,位置字段缺失：lat 为空（缺失不以0代替）
+1710000120,000001,DATA_DELAYED,MEDIUM,timestamp,数据延迟 120 秒，超过 60 秒阈值（batch_time=1710000120）
+1710000120,780bbb,HEADING_OUT_OF_RANGE,MEDIUM,heading,航向越界：heading=360.0，要求 0<=heading<360
+1710000120,780aaa,DUPLICATE_RECORD,MEDIUM,target_id+timestamp,联合键 780aaa/1710000100 出现 2 条重复记录
+1710000120,780aaa,DUPLICATE_RECORD,MEDIUM,target_id+timestamp,联合键 780aaa/1710000100 出现 2 条重复记录

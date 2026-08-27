@@ -1,0 +1,10 @@
+{
+  "source_records": 5,
+  "encoded_frames": 3,
+  "decoded_valid_frames": 3,
+  "multitime_targets": 3,
+  "track_records": 9,
+  "unified_messages": 6,
+  "alerts": 5,
+  "sqlite_written": true
+}

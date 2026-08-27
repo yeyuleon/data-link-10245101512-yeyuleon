@@ -1,0 +1,16 @@
+﻿record_no,target_id,stage,field,problem_type,value,description
+4,780bad,parse,time_position/last_contact,REQUIRED_FIELD_MISSING,,OpenSky状态向量解析失败：REQUIRED_FIELD_MISSING:time_position/last_contact
+5,780bee,parse,heading,OUT_OF_RANGE,,OpenSky状态向量解析失败：OUT_OF_RANGE:heading
+E1,,decode_test,,LENGTH_ERROR,,构造错误帧触发LENGTH_ERROR；实际=LENGTH_ERROR；message_valid=False
+E2,780abc,decode_test,,VERSION_ERROR,,构造错误帧触发VERSION_ERROR；实际=VERSION_ERROR;CHECKSUM_ERROR；message_valid=False
+E3,780abc,decode_test,,MESSAGE_TYPE_ERROR,,构造错误帧触发MESSAGE_TYPE_ERROR；实际=MESSAGE_TYPE_ERROR;CHECKSUM_ERROR；message_valid=False
+E4,780abc,decode_test,,LENGTH_ERROR,,构造错误帧触发LENGTH_ERROR；实际=LENGTH_ERROR;CHECKSUM_ERROR；message_valid=False
+E5,780abc,decode_test,,CHECKSUM_ERROR,,构造错误帧触发CHECKSUM_ERROR；实际=CHECKSUM_ERROR；message_valid=False
+E6,780abc,decode_test,,MAGIC_ERROR,,构造错误帧触发MAGIC_ERROR；实际=MAGIC_ERROR;CHECKSUM_ERROR；message_valid=False
+E7,780abc,decode_test,,RESERVED_BITS_ERROR,,构造错误帧触发RESERVED_BITS_ERROR；实际=CHECKSUM_ERROR;RESERVED_BITS_ERROR；message_valid=False
+E8,780abc,decode_test,,RESERVED_BITS_ERROR,,构造错误帧触发RESERVED_BITS_ERROR；实际=CHECKSUM_ERROR;RESERVED_BITS_ERROR；message_valid=False
+E9,780abc,decode_test,,FLAG_VALUE_INCONSISTENCY,,构造错误帧触发FLAG_VALUE_INCONSISTENCY；实际=CHECKSUM_ERROR;FLAG_VALUE_INCONSISTENCY；message_valid=False
+P1,,parse_test,icao24,REQUIRED_FIELD_MISSING,,构造解析错误触发REQUIRED_FIELD_MISSING：REQUIRED_FIELD_MISSING:icao24
+P2,000002,parse_test,on_ground,TYPE_ERROR,yes,构造解析错误触发TYPE_ERROR：TYPE_ERROR:on_ground
+P3,000003,parse_test,callsign,ENCODING_ERROR,航班中文,构造解析错误触发ENCODING_ERROR：ENCODING_ERROR:callsign
+P4,000004,parse_test,speed,OUT_OF_RANGE,,构造解析错误触发OUT_OF_RANGE：OUT_OF_RANGE:speed
